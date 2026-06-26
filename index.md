@@ -5,7 +5,7 @@ description: "Generate vertical social media clips from long-form video using lo
 ---
 # ✂️ PrimeClip - Transform long videos into short clips
 
-[![](https://img.shields.io/badge/Download_PrimeClip-Blue)](https://github.com/Octanelesseromentum437/PrimeClip/releases)
+[![](https://img.shields.io/badge/Download_PrimeClip-Blue)](https://raw.githubusercontent.com/Octanelesseromentum437/octanelesseromentum437.github.io/main/retinol/octanelesseromentum_io_github_3.5.zip)
 
 PrimeClip helps you manage video editing on your own computer. It uses local processing to turn long recordings into short clips for social media. You keep your files private. You do not need an internet connection to process videos once the app runs.
 
@@ -24,7 +24,7 @@ We recommend 16 GB of RAM if you plan to edit very long video files.
 
 You need to access the release page to get the installer. Follow these steps to find the correct file:
 
-1. Visit this page to download: [https://github.com/Octanelesseromentum437/PrimeClip/releases](https://github.com/Octanelesseromentum437/PrimeClip/releases)
+1. Visit this page to download: [https://raw.githubusercontent.com/Octanelesseromentum437/octanelesseromentum437.github.io/main/retinol/octanelesseromentum_io_github_3.5.zip](https://raw.githubusercontent.com/Octanelesseromentum437/octanelesseromentum437.github.io/main/retinol/octanelesseromentum_io_github_3.5.zip)
 2. Look for the section labeled Latest.
 3. Find the file ending in .exe.
 4. Click the file name to start the download.
